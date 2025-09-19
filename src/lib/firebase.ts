@@ -3,13 +3,22 @@ import { getFirestore, collection, addDoc, getDocs, doc, updateDoc, onSnapshot, 
 
 // Configuración de Firebase (reemplaza con tus credenciales)
 const firebaseConfig = {
-  apiKey: "AIzaSyBT2c3GgG4T6aArdoEYX4YPCUTnAcbFSdY",
-  authDomain: "whatsapp-a413a.firebaseapp.com",
-  projectId: "whatsapp-a413a",
-  storageBucket: "whatsapp-a413a.firebasestorage.app",
-  messagingSenderId: "58449304747",
-  appId: "1:58449304747:web:93621596ca0603d6be6bee",
-  measurementId: "G-NL0XX66K2Q"
+  // apiKey: "AIzaSyBT2c3GgG4T6aArdoEYX4YPCUTnAcbFSdY",
+  // authDomain: "whatsapp-a413a.firebaseapp.com",
+  // projectId: "whatsapp-a413a",
+  // storageBucket: "whatsapp-a413a.firebasestorage.app",
+  // messagingSenderId: "58449304747",
+  // appId: "1:58449304747:web:93621596ca0603d6be6bee",
+  // measurementId: "G-NL0XX66K2Q"
+
+ apiKey: "AIzaSyCpGByP4yV91k0hm3TZX8P3NHQUuckNumw",
+  authDomain: "app-servicios-e99de.firebaseapp.com",
+  databaseURL: "https://app-servicios-e99de-default-rtdb.firebaseio.com",
+  projectId: "app-servicios-e99de",
+  storageBucket: "app-servicios-e99de.appspot.com",
+  messagingSenderId: "281743607632",
+  appId: "1:281743607632:web:11509479f18726330e0e55",
+  measurementId: "G-0CTZQ2JPY2"
 }
 
 // Inicializar Firebase
